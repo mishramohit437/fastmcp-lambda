@@ -1,0 +1,16 @@
+[project]
+name = "mcp-fast-mcp"
+version = "0.1.0"
+description = "An MCP server built with FastMCP"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=0.1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+mcp-fast-mcp = "mcp_fast_mcp.server:main"
